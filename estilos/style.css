@@ -4,6 +4,7 @@
 
 @import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Passion+One:wght@400;700;900&family=Playwrite+MX+Guides&family=Sriracha&display=swap');
 
+
 body {
     margin: 0;
     padding: 0;
@@ -120,4 +121,24 @@ footer {
     color: white;
     padding: 15px;
     text-align: center;
+}
+
+@media (max-width: 600px) {
+    .poema1,
+    .poema2,
+    .poema3,
+    .poema4,
+    .poema5 {
+        font-size: 6vw;
+        padding-left: 15px;
+        padding-right: 10px;
+    }
+}
+
+@media (max-width: 600px) {
+    .titulo h1 {
+        font-size: 12vw;
+        padding-left: 15px;
+        padding-right: 10px;
+    }
 }
